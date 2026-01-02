@@ -16,7 +16,7 @@
     </properties>
 
     <modules>
-        <module></module>
+        <module>bank-statement-analysis</module>
     </modules>
 
 </project>
